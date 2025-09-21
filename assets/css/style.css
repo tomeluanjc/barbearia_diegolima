@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Tahoma";
+}
+
+.container{
+    width: 65%;
+    margin: 0 auto;
+}
+
+/* SECTION 1 */
+
+.section1{
+    padding: 50px 0;
+    background-color: #313030;
+    text-align: center;
+}
+
+.section1 img{
+    width: 120px;
+    border-radius: 50%;
+}
+
+.section1 p{
+    margin: 15px;
+}
+
+.section1 p a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    border-bottom: 2px solid #FFFFFF;
+}
+
+.section2{
+    padding: 50px 0;
+    background-color: #cdcbcb;
+    text-align: center;
+}
+
+/* SECTION 2 */
+
+.section2 img{
+    width: 70%;
+    height: 340px;
+}
+
+/* SECTION 3 */
+
+.section3{
+    padding: 50px 0;
+    background-color: #313030;    
+    color: white;
+    text-align: center;
+}
+
+.section3 h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section3 h3{
+    font-weight: normal;
+    font-size: 20px;
+}
+
+.section3 img{
+    width: 450px;
+    margin: 20px 0;
+}
+
+.section3 .container p{
+    line-height: 25px;
+    text-align: justify;
+}
+
+/* SECTION 4 */
+
+.section4{
+    padding: 50px 0;
+    background-color: #cdcbcb;
+    text-align: center;
+}
+
+.section4 p{
+    line-height: 25px;
+    width: 40%;
+    margin: 30px auto 30px auto;
+}
+
+.section4 ul{
+    display: inline-block;
+    line-height: 32px;
+}
+
+.section4 ul li{
+    text-align: left;
+}
+
+.section4 ul li span{
+    font-weight: bold;
+}
+
+/* SECTION 5 */
+
+.section5{
+    padding: 50px 0;
+    background-color: #313030;    
+    color: white;
+    text-align: center;
+}
+
+.section5 img{
+    width: 250px;
+    margin: 20px 0;
+    border-radius: 50%;
+}
+
+.section5 p{
+    text-align: justify;
+    line-height: 25px;
+}
+
+/* SECTION 6 */
+
+.section6{
+    text-align: center;
+    padding: 50px 0;
+    background-color: #cdcbcb;
+}
+
+.section6 p{
+    width: 65%;
+    padding: 15px 5px;
+    background-color: #313030;
+    margin-bottom: 20px;
+    text-align: center;
+    margin: 0 auto;
+    color: #FFFFFF;
+}
+
+.section6 iframe{
+    margin: 30px auto;
+    height: 300px;
+    width: 700px;
+    border: 0;
+}
+
+.section6 ul {
+  display: block;   
+}
+
+.section6 ul li {
+  list-style: none;
+  margin: 10px;
+  text-align: center; 
+}
+
+.section6 ul li a {
+  display: inline-block; 
+  background-color: #FFFFFF;
+  color: #313030;
+  border-radius: 5px;
+  padding: 5px 10px;
+  text-decoration: none;
+}
